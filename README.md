@@ -1,5 +1,13 @@
 # Drawing Audit Expert（2D图纸审核高手）
 
+## 官方网页 / Official website
+
+- [DrawingAudit 产品与下载说明](https://drawingaudit.aiworklab.top/) · [English product page](https://drawingaudit.aiworklab.top/en/)
+- [机械图纸审核示例](https://drawingaudit.aiworklab.top/drawing-review-example/) · [English review example](https://drawingaudit.aiworklab.top/en/drawing-review-example/)
+- [AIWorkLab 项目详情 / Project overview](https://aiworklab.top/projects/drawing-audit/)
+
+DrawingAuditExpert helps small engineering and manufacturing teams review 2D PDF drawings before sending them to suppliers. Review findings are for an engineer to verify; the tool does not approve or release drawings. This repository documents the local audit tool; check the official pages above for web and desktop availability.
+
 一个本地运行的网页工具，对标豆包工作的对话式界面，用于批量审核 2D 工程图纸（PDF）。
 
 ## 核心特性
